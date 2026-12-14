@@ -1,0 +1,16 @@
+.idea/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+config.ini
+.env
+
+logs/
+*.log
+
+rag_qa/models/
+
+.DS_Store
+Thumbs.db
